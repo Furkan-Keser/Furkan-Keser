@@ -1,36 +1,62 @@
+
 # Hi, I'm Furkan Keser 👋
 
-Software Engineer focused on **Backend Development, Data and Artificial Intelligence**.
+**Software Engineering Graduate | Open to Graduate & Entry-Level Opportunities**
 
-- 🎓 Software Engineering graduate from Karabük University
-- 💻 Building applications with **C#/.NET, Python and SQL**
-- 🤖 Interested in **LLMs, AI Agents, MCP and AI-powered enterprise applications**
-- 📊 Experience with **MSSQL, PostgreSQL, Business Intelligence and data analysis**
-- 📍 Istanbul, Türkiye
+## About Me
 
-## Featured Project
+- 🎓 Software Engineering graduate from Karabük University (2026).
+- 💼 Completed two Business Intelligence internships at AssisTT.
+- 💻 Hands-on experience in software development, databases, reporting, and automation.
+- 🤖 Developing AI-powered applications and enterprise software solutions.
+- 🌱 Open to career opportunities across software engineering, information technology, and related fields.
+- 📍 Istanbul, Türkiye | Open to on-site, hybrid, and remote opportunities.
 
-### [Logo AI Agent](https://github.com/Furkan-Keser/logo-ai-agent)
+## Featured Projects
 
-AI-powered natural language data assistant for Logo ERP.
+### AI-Powered ERP Assistant
+- Natural language interaction with ERP data.
+- Secure, read-only SQL query generation.
+- Python, FastAPI, MSSQL, and LLM integration.
+- Internal pilot testing and data security controls.
 
-- Natural language → SQL
-- FastAPI backend
-- Microsoft SQL Server integration
-- LLM-based SQL Agent
-- Read-only SQL security layer
-- Sales, finance, inventory and customer analysis
-- Follow-up question and conversation context support
+### ERP Reporting & Data Automation
+- Automated ERP data extraction and reporting.
+- Daily and weekly reporting workflows.
+- Python, SQL, ETL, JSON, and scheduled automation.
 
-## Tech Stack
+### Furkan AI OS
+- Multi-agent AI platform under active development.
+- Planning, development, testing, and review workflows.
+- FastAPI, PostgreSQL, REST APIs, and local AI integration.
 
-**Languages:** C#, Python, Kotlin, SQL  
-**Backend:** .NET, FastAPI, REST API, Entity Framework  
-**Databases:** MSSQL, PostgreSQL, SQLite  
-**AI & Data:** LLMs, AI Agents, MCP, FastMCP, TensorFlow Lite, NLP, BI  
-**Tools:** Git, GitHub, Visual Studio, VS Code
+### [Python MCP Server](https://github.com/Furkan-Keser/my-mcp-server)
+- Secure file management and automation.
+- Backup, restoration, and access controls.
+- 28 passing automated tests using pytest.
 
-## Connect with me
+### [Order Notification System](https://github.com/Furkan-Keser/order-notification-system)
+- Full-stack order management application.
+- Spring Boot, React, PostgreSQL, and Docker.
 
-- LinkedIn: [linkedin.com/in/furkan-keser-11931831a](https://www.linkedin.com/in/furkan-keser-11931831a)
-- Email: `furkik10@gmail.com`
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL, JavaScript |
+| Backend | FastAPI, REST APIs |
+| Databases | PostgreSQL, Microsoft SQL Server |
+| Data & BI | ETL, SSIS, Excel, Reporting |
+| AI & Automation | LLMs, MCP, FastMCP, Ollama |
+| Testing | pytest, Automated Testing |
+| Tools | Git, GitHub, Docker, VS Code |
+
+## Career Interests
+
+Open to graduate and entry-level opportunities across software engineering, data, business intelligence, ERP, artificial intelligence, information technology, and related fields.
+
+## Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/furkan-keser-11931831a)
+- [GitHub](https://github.com/Furkan-Keser)
+- Email: furkik10@gmail.com
